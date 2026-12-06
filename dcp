@@ -23,6 +23,13 @@ fi
 
 echo Using ${COMPOSE} on container "${APP_CONTAINER}"
 
+# without a terminal (e.g. the theme build's publish step) `compose exec` must not allocate a TTY,
+# otherwise the command silently does nothing
+TTY_FLAG=""
+if [ ! -t 0 ] || [ ! -t 1 ]; then
+    TTY_FLAG="-T"
+fi
+
 if [ $# -gt 0 ]; then
     if [ "$1" == "build" ]; then
         $COMPOSE up --build
@@ -34,19 +41,19 @@ if [ $# -gt 0 ]; then
     elif [ "$1" == "artisan" ] || [ "$1" == "art" ] || [ "$1" == "a" ]; then
         shift 1
         EXEC_CMD="cd /var/www && php artisan $@"
-        $COMPOSE exec $APP_CONTAINER bash -c "$EXEC_CMD"
+        $COMPOSE exec $TTY_FLAG $APP_CONTAINER bash -c "$EXEC_CMD"
     elif [ "$1" == "bin/console" ]; then
         shift 1
         EXEC_CMD="cd /var/www && php bin/console $@"
-        $COMPOSE exec $APP_CONTAINER bash -c "$EXEC_CMD"
+        $COMPOSE exec $TTY_FLAG $APP_CONTAINER bash -c "$EXEC_CMD"
     elif [ "$1" == "app/console" ]; then
         shift 1
         EXEC_CMD="cd /var/www && php app/console $@"
-        $COMPOSE exec $APP_CONTAINER bash -c "$EXEC_CMD"
+        $COMPOSE exec $TTY_FLAG $APP_CONTAINER bash -c "$EXEC_CMD"
     elif [ "$1" == "composer" ]; then
         shift 1
         EXEC_CMD="cd /var/www && composer $@"
-        $COMPOSE exec $APP_CONTAINER bash -c "$EXEC_CMD"
+        $COMPOSE exec $TTY_FLAG $APP_CONTAINER bash -c "$EXEC_CMD"
     else
         $COMPOSE $@
     fi
