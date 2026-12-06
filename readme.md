@@ -22,10 +22,19 @@ Not all modules used by the platform are public: `bocian`, `catalog`, `stock`, `
 
 The Page module's frontend routes are disabled: the homepage and CMS pages come from the project's own Website module, and its frontend theme usually starts from [ThemeSkeleton](https://github.com/JabiruCMS/ThemeSkeleton). Until a project adds them, the public site answers 404 and only the admin and the auth pages work.
 
+## New project
+
+This repository is a GitHub template repository: do not fork it, create the project's repository from it.
+
+* `gh repo create JabiruCMS/<Project> --template JabiruCMS/Platform --private --clone`, or on GitHub: **Use this template** → **Create a new repository** (owner `JabiruCMS`, Private, without "Include all branches"); the new repository starts with one commit holding the template's current files
+* rename the `jabirucms-*` containers and network (`docker-compose.yml`, `.docker/nginx/default.conf`, `.env.example`) and pick free ports in `docker-compose.yml`; `dcp` finds the PHP container by its `container_name` ending in `php`
+* keep only the modules the project needs in `composer.json` (Eshop needs Payment and Shipping)
+* add the project's own Website module and theme (from [ThemeSkeleton](https://github.com/JabiruCMS/ThemeSkeleton)) to `require` and `repositories` in `composer.json`, and enable them in `modules_statuses.json`
+* continue with the installation below
+
 ## Installation
 
 * clone the repository
-* for a new project, rename the `jabirucms-*` containers and network (`docker-compose.yml`, `.docker/nginx/default.conf`, `.env.example`) and pick free ports in `docker-compose.yml`
 * check `composer.json` and remove modules you do not have access to
 * copy `.env.example` -> `.env`
 * run `./dcp build` to make sure the containers will be built with the most up-to-date config (in some cases you can run `./dcp up` instead if you know for sure there were no docker config changes since the last time)
