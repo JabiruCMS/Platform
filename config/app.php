@@ -56,6 +56,9 @@ return [
 
     'url' => env('APP_URL', 'http://localhost'),
 
+    // generate https URLs even when the request reaches PHP over http (e.g. behind a TLS-terminating proxy)
+    'force_https' => (bool) env('APP_FORCE_HTTPS', false),
+
     /*
     |--------------------------------------------------------------------------
     | Allow static translations to be editable via GUI

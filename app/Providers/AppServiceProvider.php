@@ -33,7 +33,7 @@ class AppServiceProvider extends ServiceProvider
             return $carbon->format('d/m/y H:i:s');
         });
 
-        if (env('APP_FORCE_HTTPS', false)) {
+        if (config('app.force_https')) {
             URL::forceScheme('https');
         }
     }
