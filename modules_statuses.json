@@ -16,5 +16,7 @@
     "Slider": true,
     "Stock": true,
     "Blog": true,
-    "Contact": true
+    "Contact": true,
+    "Payment": true,
+    "Shipping": true
 }

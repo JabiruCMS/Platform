@@ -1,0 +1,21 @@
+# Static analysis for the upgrade: level 0 finds calls to classes/methods/functions that do not exist
+# (e.g. removed by Laravel or package upgrades) in code the smoke tests do not reach.
+# Run: docker exec -w /var/www jabirucms-php vendor/bin/phpstan analyse --memory-limit=2G
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 0
+    paths:
+        - app
+        - Modules
+        - vendor/jabirucms/stylist/src
+        - vendor/jabirucms/laravel-menus/src
+        - vendor/jabirucms/laravel-sidebar/src
+    excludePaths:
+        analyseAndScan:
+            - Modules/*/Tests/*
+            - Modules/*/node_modules/*
+            - Modules/*/Assets/*
+            - Modules/*/Resources/*
+    tmpDir: storage/upgrade/phpstan
