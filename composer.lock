@@ -2905,12 +2905,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/User.git",
-                "reference": "012203a0150f02bcb131573365b04877de805c6f"
+                "reference": "a63422f675a6148051bb76cb1aaa47cb960bb085"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/User/zipball/012203a0150f02bcb131573365b04877de805c6f",
-                "reference": "012203a0150f02bcb131573365b04877de805c6f",
+                "url": "https://api.github.com/repos/JabiruCMS/User/zipball/a63422f675a6148051bb76cb1aaa47cb960bb085",
+                "reference": "a63422f675a6148051bb76cb1aaa47cb960bb085",
                 "shasum": ""
             },
             "require": {
@@ -2963,7 +2963,7 @@
                 "issues": "https://github.com/AsgardCms/Platform/issues",
                 "source": "https://github.com/AsgardCms/User"
             },
-            "time": "2026-12-05T07:58:40+00:00"
+            "time": "2026-12-06T08:27:31+00:00"
         },
         {
             "name": "jabirucms/workshop-module",
