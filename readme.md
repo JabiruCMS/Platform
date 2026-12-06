@@ -12,7 +12,9 @@ The original CMS was fully modular in the initial versions, but later moved to m
 
 Modules are developed on `master` and tagged `vMAJOR.MINOR`, where MAJOR is the Laravel version they support: `v13.x` runs on Laravel 13. This is not SemVer; the minor number just counts releases. Projects require modules by tag (e.g. `"jabirucms/core-module": "^13.0"`), so a project stays on its Laravel line until it is upgraded. The last Laravel 9 state is tagged `v9.0`.
 
-During the Laravel 13 transition, the upgraded modules live on temporary `L13` branches (`dev-L13`), which are merged to `master` and tagged `v13.0` once all projects are upgraded. Until then this template requires `dev-L13`.
+This template requires the modules by tag (`^13.0`). The forks of upstream packages (`jabirucms/stylist`, `jabirucms/laravel-menus`, `jabirucms/laravel-sidebar`) keep their own versioning and are required from `dev-master` by Core and Menu. A fix in a module reaches projects once it is tagged (`v13.1`, ...): tag the module's `master` after merging.
+
+The temporary `L13` branches of the Laravel 13 transition now mirror `master`; they are deleted once no project requires `dev-L13`.
 
 ## Modules and module development
 

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d1c5026c25267a937aab2c9fe102515c",
+    "content-hash": "b05ad0b7abd4befaaff94e66737a319f",
     "packages": [
         {
             "name": "astrotomic/laravel-translatable",
@@ -173,11 +173,11 @@
         },
         {
             "name": "bociancz/bocian-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "git@ssh.bitbucket.org:bociancz/bocian-module.git",
-                "reference": "601f934d86f09b045a6ed68a8ed1364ab71da94a"
+                "reference": "79e9b857fdebfad4a158f06f2919a688266b9672"
             },
             "require": {
                 "php": ">=7.0"
@@ -194,15 +194,15 @@
                 }
             ],
             "description": "Custom functions and helpers for AsgardCMS/JabiruCMS",
-            "time": "2026-12-05T21:43:37+00:00"
+            "time": "2026-12-06T21:57:00+00:00"
         },
         {
             "name": "bociancz/catalog-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "git@ssh.bitbucket.org:bociancz/catalog-module.git",
-                "reference": "8c1e1b7be2c0007bd55780ed6564a08e7065cc55"
+                "reference": "43f254ed35a4637a95531c4baac10e6d3777c71c"
             },
             "require": {
                 "composer/installers": "^2.0",
@@ -231,11 +231,11 @@
                 }
             ],
             "description": "Catalog module for AsgardCMS",
-            "time": "2026-12-05T21:43:40+00:00"
+            "time": "2026-12-06T21:57:00+00:00"
         },
         {
             "name": "bociancz/eshop-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "git@ssh.bitbucket.org:bociancz/eshop-module.git",
@@ -271,7 +271,7 @@
         },
         {
             "name": "bociancz/gallery-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/BocianCZ/gallery-module.git",
@@ -316,14 +316,14 @@
             ],
             "support": {
                 "issues": "https://github.com/BocianCZ/gallery-module/issues",
-                "source": "https://github.com/BocianCZ/gallery-module/tree/L13"
+                "source": "https://github.com/BocianCZ/gallery-module/tree/v13.0"
             },
             "time": "2026-12-05T06:49:28+00:00",
-            "published-time": "2026-12-05T08:29:57+00:00"
+            "published-time": "2026-12-06T22:21:20+00:00"
         },
         {
             "name": "bociancz/postal-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "git@ssh.bitbucket.org:bociancz/postal-module.git",
@@ -357,7 +357,7 @@
         },
         {
             "name": "bociancz/shipping-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "git@ssh.bitbucket.org:bociancz/shipping-module.git",
@@ -388,7 +388,7 @@
         },
         {
             "name": "bociancz/slider-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/BocianCZ/Slider-module.git",
@@ -453,7 +453,7 @@
         },
         {
             "name": "bociancz/stock-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "git@ssh.bitbucket.org:bociancz/stock-module.git",
@@ -1991,27 +1991,22 @@
         },
         {
             "name": "jabirucms/adminlte-theme",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/AdminLTE.git",
-                "reference": "ea8a6995ebc0c7982714b5602e4640fc6ae2f883"
+                "reference": "b328a58b39857d75f53a41b6ddca168209237bd1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/AdminLTE/zipball/ea8a6995ebc0c7982714b5602e4640fc6ae2f883",
-                "reference": "ea8a6995ebc0c7982714b5602e4640fc6ae2f883",
+                "url": "https://api.github.com/repos/JabiruCMS/AdminLTE/zipball/b328a58b39857d75f53a41b6ddca168209237bd1",
+                "reference": "b328a58b39857d75f53a41b6ddca168209237bd1",
                 "shasum": ""
             },
             "require": {
                 "composer/installers": "^2.0"
             },
             "type": "asgard-theme",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.0.x-dev"
-                }
-            },
             "scripts": {
                 "post-install-cmd": [
                     "php artisan stylist:publish"
@@ -2035,13 +2030,13 @@
                 "asgard-cms"
             ],
             "support": {
-                "source": "https://github.com/JabiruCMS/AdminLTE/tree/L13"
+                "source": "https://github.com/JabiruCMS/AdminLTE/tree/v13.0"
             },
-            "time": "2026-12-05T07:10:29+00:00"
+            "time": "2026-12-06T21:57:02+00:00"
         },
         {
             "name": "jabirucms/blog-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/Blog.git",
@@ -2085,13 +2080,13 @@
                 "journal"
             ],
             "support": {
-                "source": "https://github.com/JabiruCMS/Blog/tree/L13"
+                "source": "https://github.com/JabiruCMS/Blog/tree/v13.0"
             },
             "time": "2026-12-06T07:16:44+00:00"
         },
         {
             "name": "jabirucms/contact-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "git@github.com:JabiruCMS/Contact.git",
@@ -2136,30 +2131,30 @@
                 }
             ],
             "support": {
-                "source": "https://github.com/JabiruCMS/Contact/tree/L13",
+                "source": "https://github.com/JabiruCMS/Contact/tree/v13.0",
                 "issues": "https://github.com/JabiruCMS/Contact/issues"
             },
             "time": "2026-12-05T07:53:20+00:00"
         },
         {
             "name": "jabirucms/core-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/Core.git",
-                "reference": "faf778c6641ab22b5f89bc44f1dcb7404d779598"
+                "reference": "2a09572be387337a5e0a1510f762080ff8960506"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/Core/zipball/faf778c6641ab22b5f89bc44f1dcb7404d779598",
-                "reference": "faf778c6641ab22b5f89bc44f1dcb7404d779598",
+                "url": "https://api.github.com/repos/JabiruCMS/Core/zipball/2a09572be387337a5e0a1510f762080ff8960506",
+                "reference": "2a09572be387337a5e0a1510f762080ff8960506",
                 "shasum": ""
             },
             "require": {
                 "astrotomic/laravel-translatable": "^11.9",
                 "composer/installers": "^2.0",
-                "jabirucms/laravel-sidebar": "dev-L13",
-                "jabirucms/stylist": "dev-L13",
+                "jabirucms/laravel-sidebar": "dev-master",
+                "jabirucms/stylist": "dev-master",
                 "laracasts/presenter": "^0.2.4",
                 "laravellux/html": "^7.1",
                 "mcamara/laravel-localization": "^2.4",
@@ -2177,11 +2172,6 @@
                 "asgardcms/notification-module": "Allows notifications to be sent to the user. Optionally real-time notifications."
             },
             "type": "asgard-module",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.0.x-dev"
-                }
-            },
             "autoload-dev": {
                 "psr-4": {
                     "Modules\\Core\\": ".",
@@ -2208,20 +2198,20 @@
                 "issues": "https://github.com/AsgardCms/Platform/issues",
                 "source": "https://github.com/AsgardCms/Core"
             },
-            "time": "2026-12-05T21:43:37+00:00"
+            "time": "2026-12-06T21:57:02+00:00"
         },
         {
             "name": "jabirucms/dashboard-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/Dashboard.git",
-                "reference": "13c55d1023830b121556bb688d6672440d51ece5"
+                "reference": "770c1138eb4166e232f613a6de63f1d38c275d69"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/Dashboard/zipball/13c55d1023830b121556bb688d6672440d51ece5",
-                "reference": "13c55d1023830b121556bb688d6672440d51ece5",
+                "url": "https://api.github.com/repos/JabiruCMS/Dashboard/zipball/770c1138eb4166e232f613a6de63f1d38c275d69",
+                "reference": "770c1138eb4166e232f613a6de63f1d38c275d69",
                 "shasum": ""
             },
             "require": {
@@ -2232,11 +2222,6 @@
                 "friendsofphp/php-cs-fixer": "^2.12"
             },
             "type": "asgard-module",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.0.x-dev"
-                }
-            },
             "license": [
                 "MIT"
             ],
@@ -2257,31 +2242,26 @@
                 "issues": "https://github.com/AsgardCms/Dashboard/issues",
                 "source": "https://github.com/AsgardCms/Dashboard"
             },
-            "time": "2026-12-05T06:49:24+00:00"
+            "time": "2026-12-06T21:57:02+00:00"
         },
         {
             "name": "jabirucms/flatly-theme",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/Flatly.git",
-                "reference": "095610c65f13f881ca45b7d872301292beb37898"
+                "reference": "9c768211a439638ba49c116041e44997b30c4977"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/Flatly/zipball/095610c65f13f881ca45b7d872301292beb37898",
-                "reference": "095610c65f13f881ca45b7d872301292beb37898",
+                "url": "https://api.github.com/repos/JabiruCMS/Flatly/zipball/9c768211a439638ba49c116041e44997b30c4977",
+                "reference": "9c768211a439638ba49c116041e44997b30c4977",
                 "shasum": ""
             },
             "require": {
                 "composer/installers": "^2.0"
             },
             "type": "asgard-theme",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.0.x-dev"
-                }
-            },
             "scripts": {
                 "post-install-cmd": [
                     "php artisan stylist:publish"
@@ -2305,13 +2285,13 @@
                 "asgard-cms"
             ],
             "support": {
-                "source": "https://github.com/JabiruCMS/Flatly/tree/L13"
+                "source": "https://github.com/JabiruCMS/Flatly/tree/v13.0"
             },
-            "time": "2026-12-05T06:49:52+00:00"
+            "time": "2026-12-06T21:57:02+00:00"
         },
         {
             "name": "jabirucms/laravel-menus",
-            "version": "dev-L13",
+            "version": "dev-master",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/laravel-menus.git",
@@ -2336,6 +2316,7 @@
                 "orchestra/testbench": "^6.2",
                 "phpunit/phpunit": "^8.5"
             },
+            "default-branch": true,
             "type": "library",
             "extra": {
                 "branch-alias": {
@@ -2388,7 +2369,7 @@
         },
         {
             "name": "jabirucms/laravel-sidebar",
-            "version": "dev-L13",
+            "version": "dev-master",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/laravel-sidebar.git",
@@ -2413,6 +2394,7 @@
                 "mockery/mockery": "^1.6",
                 "phpunit/phpunit": "^10.4"
             },
+            "default-branch": true,
             "type": "library",
             "extra": {
                 "laravel": {
@@ -2462,16 +2444,16 @@
         },
         {
             "name": "jabirucms/media-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/Media.git",
-                "reference": "e9061b3e0ec4a3c3bdb3db8f4626067e7d7da684"
+                "reference": "a3d46cb7c059a6439e3adb28e06abf7ca76b2c37"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/Media/zipball/e9061b3e0ec4a3c3bdb3db8f4626067e7d7da684",
-                "reference": "e9061b3e0ec4a3c3bdb3db8f4626067e7d7da684",
+                "url": "https://api.github.com/repos/JabiruCMS/Media/zipball/a3d46cb7c059a6439e3adb28e06abf7ca76b2c37",
+                "reference": "a3d46cb7c059a6439e3adb28e06abf7ca76b2c37",
                 "shasum": ""
             },
             "require": {
@@ -2488,11 +2470,6 @@
                 "phpunit/phpunit": "~7.0"
             },
             "type": "asgard-module",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.0.x-dev"
-                }
-            },
             "autoload-dev": {
                 "psr-4": {
                     "Modules\\Media\\": ".",
@@ -2523,25 +2500,25 @@
                 "issues": "https://github.com/AsgardCms/Platform/issues",
                 "source": "https://github.com/AsgardCms/Media"
             },
-            "time": "2026-12-05T07:53:21+00:00"
+            "time": "2026-12-06T21:57:02+00:00"
         },
         {
             "name": "jabirucms/menu-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/Menu.git",
-                "reference": "9071e10f8454da5b7c599cd1cc942c13728c0317"
+                "reference": "81106eddd890322a6a312dd45ca23b7fcbf1ca8a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/Menu/zipball/9071e10f8454da5b7c599cd1cc942c13728c0317",
-                "reference": "9071e10f8454da5b7c599cd1cc942c13728c0317",
+                "url": "https://api.github.com/repos/JabiruCMS/Menu/zipball/81106eddd890322a6a312dd45ca23b7fcbf1ca8a",
+                "reference": "81106eddd890322a6a312dd45ca23b7fcbf1ca8a",
                 "shasum": ""
             },
             "require": {
                 "composer/installers": "^2.0",
-                "jabirucms/laravel-menus": "dev-L13",
+                "jabirucms/laravel-menus": "dev-master",
                 "typicms/nestablecollection": "^6.0"
             },
             "require-dev": {
@@ -2552,11 +2529,6 @@
                 "phpunit/phpunit": "~7.0"
             },
             "type": "asgard-module",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.0.x-dev"
-                }
-            },
             "autoload-dev": {
                 "psr-4": {
                     "Modules\\Menu\\": ".",
@@ -2585,20 +2557,20 @@
                 "issues": "https://github.com/AsgardCms/Menu/issues",
                 "source": "https://github.com/AsgardCms/Menu"
             },
-            "time": "2026-12-05T06:49:32+00:00"
+            "time": "2026-12-06T21:57:02+00:00"
         },
         {
             "name": "jabirucms/page-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/Page.git",
-                "reference": "016283d1c4ce27841b4689fd225dba4470e0a4ec"
+                "reference": "71a1bde17723df59afe7cfc4b66efc64bc718a7f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/Page/zipball/016283d1c4ce27841b4689fd225dba4470e0a4ec",
-                "reference": "016283d1c4ce27841b4689fd225dba4470e0a4ec",
+                "url": "https://api.github.com/repos/JabiruCMS/Page/zipball/71a1bde17723df59afe7cfc4b66efc64bc718a7f",
+                "reference": "71a1bde17723df59afe7cfc4b66efc64bc718a7f",
                 "shasum": ""
             },
             "require": {
@@ -2609,11 +2581,6 @@
                 "phpunit/phpunit": "~7.0"
             },
             "type": "asgard-module",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.0.x-dev"
-                }
-            },
             "autoload-dev": {
                 "psr-4": {
                     "Modules\\Page\\": ".",
@@ -2640,11 +2607,11 @@
                 "issues": "https://github.com/AsgardCms/Page/issues",
                 "source": "https://github.com/AsgardCms/Page"
             },
-            "time": "2026-12-05T08:05:59+00:00"
+            "time": "2026-12-06T21:57:02+00:00"
         },
         {
             "name": "jabirucms/payment-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "git@github.com:JabiruCMS/Payment.git",
@@ -2679,23 +2646,23 @@
                 }
             ],
             "support": {
-                "source": "https://github.com/JabiruCMS/Payment/tree/L13",
+                "source": "https://github.com/JabiruCMS/Payment/tree/v13.0",
                 "issues": "https://github.com/JabiruCMS/Payment/issues"
             },
             "time": "2026-12-06T00:38:11+00:00"
         },
         {
             "name": "jabirucms/setting-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/Setting.git",
-                "reference": "789b47e8a4738bf8d7aa63020f7874bb0989f63d"
+                "reference": "a401c0d18ac41f10c0ea7a5d1c0190e1c6dc89cf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/Setting/zipball/789b47e8a4738bf8d7aa63020f7874bb0989f63d",
-                "reference": "789b47e8a4738bf8d7aa63020f7874bb0989f63d",
+                "url": "https://api.github.com/repos/JabiruCMS/Setting/zipball/a401c0d18ac41f10c0ea7a5d1c0190e1c6dc89cf",
+                "reference": "a401c0d18ac41f10c0ea7a5d1c0190e1c6dc89cf",
                 "shasum": ""
             },
             "require": {
@@ -2706,11 +2673,6 @@
                 "phpunit/phpunit": "~7.0"
             },
             "type": "asgard-module",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.0.x-dev"
-                }
-            },
             "autoload-dev": {
                 "psr-4": {
                     "Modules\\Setting\\": ".",
@@ -2737,11 +2699,11 @@
                 "issues": "https://github.com/AsgardCms/Platform/issues",
                 "source": "https://github.com/AsgardCms/Setting"
             },
-            "time": "2026-12-05T08:05:52+00:00"
+            "time": "2026-12-06T21:57:02+00:00"
         },
         {
             "name": "jabirucms/stylist",
-            "version": "dev-L13",
+            "version": "dev-master",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/stylist.git",
@@ -2762,6 +2724,7 @@
             "require-dev": {
                 "orchestra/testbench": "^4.0|^5.0"
             },
+            "default-branch": true,
             "type": "library",
             "autoload": {
                 "psr-4": {
@@ -2787,16 +2750,16 @@
         },
         {
             "name": "jabirucms/tag-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/Tag.git",
-                "reference": "d3ed8d9450fa09559170b0d399c96a0fd4dcea93"
+                "reference": "69b922a24b2eed5e05f410c4cebe4f57a3cff814"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/Tag/zipball/d3ed8d9450fa09559170b0d399c96a0fd4dcea93",
-                "reference": "d3ed8d9450fa09559170b0d399c96a0fd4dcea93",
+                "url": "https://api.github.com/repos/JabiruCMS/Tag/zipball/69b922a24b2eed5e05f410c4cebe4f57a3cff814",
+                "reference": "69b922a24b2eed5e05f410c4cebe4f57a3cff814",
                 "shasum": ""
             },
             "require": {
@@ -2808,11 +2771,6 @@
                 "phpunit/phpunit": "~7.0"
             },
             "type": "asgard-module",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.0.x-dev"
-                }
-            },
             "autoload": {
                 "psr-4": {
                     "Modules\\Tag\\": ""
@@ -2840,22 +2798,22 @@
                 "tags"
             ],
             "support": {
-                "source": "https://github.com/JabiruCMS/Tag/tree/L13"
+                "source": "https://github.com/JabiruCMS/Tag/tree/v13.0"
             },
-            "time": "2026-12-05T06:49:44+00:00"
+            "time": "2026-12-06T21:57:02+00:00"
         },
         {
             "name": "jabirucms/translation-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/Translation.git",
-                "reference": "7a203510f47ac8fa8203e51de37c2dd5c4499a37"
+                "reference": "808870953a774f961ec1293ad66956b056a6604e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/Translation/zipball/7a203510f47ac8fa8203e51de37c2dd5c4499a37",
-                "reference": "7a203510f47ac8fa8203e51de37c2dd5c4499a37",
+                "url": "https://api.github.com/repos/JabiruCMS/Translation/zipball/808870953a774f961ec1293ad66956b056a6604e",
+                "reference": "808870953a774f961ec1293ad66956b056a6604e",
                 "shasum": ""
             },
             "require": {
@@ -2868,11 +2826,6 @@
                 "phpunit/phpunit": "~7.0"
             },
             "type": "asgard-module",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.0.x-dev"
-                }
-            },
             "autoload": {
                 "psr-4": {
                     "Modules\\Translation\\": ""
@@ -2895,22 +2848,22 @@
             ],
             "description": "Module containing all AsgardCms translations",
             "support": {
-                "source": "https://github.com/JabiruCMS/Translation/tree/L13"
+                "source": "https://github.com/JabiruCMS/Translation/tree/v13.0"
             },
-            "time": "2026-12-05T07:22:43+00:00"
+            "time": "2026-12-06T21:57:02+00:00"
         },
         {
             "name": "jabirucms/user-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/User.git",
-                "reference": "a63422f675a6148051bb76cb1aaa47cb960bb085"
+                "reference": "32a20a8393e51799ebcb43ae5dd2b4c22e7e5951"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/User/zipball/a63422f675a6148051bb76cb1aaa47cb960bb085",
-                "reference": "a63422f675a6148051bb76cb1aaa47cb960bb085",
+                "url": "https://api.github.com/repos/JabiruCMS/User/zipball/32a20a8393e51799ebcb43ae5dd2b4c22e7e5951",
+                "reference": "32a20a8393e51799ebcb43ae5dd2b4c22e7e5951",
                 "shasum": ""
             },
             "require": {
@@ -2925,11 +2878,6 @@
                 "scrutinizer/ocular": "~1.1"
             },
             "type": "asgard-module",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.0.x-dev"
-                }
-            },
             "autoload": {
                 "psr-4": {
                     "Modules\\User\\": ".",
@@ -2963,20 +2911,20 @@
                 "issues": "https://github.com/AsgardCms/Platform/issues",
                 "source": "https://github.com/AsgardCms/User"
             },
-            "time": "2026-12-06T08:27:31+00:00"
+            "time": "2026-12-06T21:57:02+00:00"
         },
         {
             "name": "jabirucms/workshop-module",
-            "version": "dev-L13",
+            "version": "v13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/JabiruCMS/Workshop.git",
-                "reference": "86923f43704ae5088aaa1bf8e5fe259dce4cba39"
+                "reference": "fcde4cefa306b9e88f6f7301a3702655ed26b6de"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/JabiruCMS/Workshop/zipball/86923f43704ae5088aaa1bf8e5fe259dce4cba39",
-                "reference": "86923f43704ae5088aaa1bf8e5fe259dce4cba39",
+                "url": "https://api.github.com/repos/JabiruCMS/Workshop/zipball/fcde4cefa306b9e88f6f7301a3702655ed26b6de",
+                "reference": "fcde4cefa306b9e88f6f7301a3702655ed26b6de",
                 "shasum": ""
             },
             "require": {
@@ -2989,11 +2937,6 @@
                 "spatie/phpunit-snapshot-assertions": "^1.0"
             },
             "type": "asgard-module",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.0.x-dev"
-                }
-            },
             "autoload-dev": {
                 "psr-4": {
                     "Modules\\Workshop\\": ".",
@@ -3021,7 +2964,7 @@
                 "issues": "https://github.com/AsgardCms/Platform/issues",
                 "source": "https://github.com/AsgardCms/Workshop"
             },
-            "time": "2026-12-05T06:49:50+00:00"
+            "time": "2026-12-06T21:57:02+00:00"
         },
         {
             "name": "knplabs/knp-snappy",
@@ -12419,31 +12362,7 @@
     ],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": {
-        "bociancz/bocian-module": 20,
-        "bociancz/catalog-module": 20,
-        "bociancz/eshop-module": 20,
-        "bociancz/gallery-module": 20,
-        "bociancz/postal-module": 20,
-        "bociancz/shipping-module": 20,
-        "bociancz/slider-module": 20,
-        "bociancz/stock-module": 20,
-        "jabirucms/adminlte-theme": 20,
-        "jabirucms/blog-module": 20,
-        "jabirucms/contact-module": 20,
-        "jabirucms/core-module": 20,
-        "jabirucms/dashboard-module": 20,
-        "jabirucms/flatly-theme": 20,
-        "jabirucms/media-module": 20,
-        "jabirucms/menu-module": 20,
-        "jabirucms/page-module": 20,
-        "jabirucms/payment-module": 20,
-        "jabirucms/setting-module": 20,
-        "jabirucms/tag-module": 20,
-        "jabirucms/translation-module": 20,
-        "jabirucms/user-module": 20,
-        "jabirucms/workshop-module": 20
-    },
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
